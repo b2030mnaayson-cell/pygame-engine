@@ -29,7 +29,7 @@ class BraveKnight(Hero):
     """
 
     def __init__(self, x: int, y: int):
-        super().__init__("Sir Ada", x, y, hp=25, attack_power=6)
+        super().__init__("Sir Ada", x, y, hp=50, attack_power=6)
 
     def symbol(self) -> str:
         return "🛡️"
@@ -69,7 +69,8 @@ class Elder(NPC):
 
     def interact(self, view):
         return SpeakAction(
-            "Walls never move, but slimes never sleep. Keep your back to a corner!"
+            "Two slimes now guard this grove, traveler. They strike only when close "
+            "-- keep your back to a corner!"
         )
 
     def symbol(self) -> str:
